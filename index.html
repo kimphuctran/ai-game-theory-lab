@@ -73,4 +73,506 @@
 </div>
 </details>
 <footer><span>Kim Phuc Tran · Research and teaching</span><nav><a href="https://arxiv.org/pdf/2606.00729v2#page=15">Payoff matrix · v2</a><a href="https://arxiv.org/html/2606.00729v3#S7.SS3">Table 13 · v3</a></nav></footer>
-</main></body></html>
+</main>
+<script>
+/* Embedded language pack. Keep experiment state, references and exported data intact. */
+(() => {
+  'use strict';
+  const entries = {
+  "Game theory for shared AI infrastructure · Kim Phuc Tran": [
+    "Théorie des jeux et infrastructure d’IA partagée · Kim Phuc Tran",
+    "Lý thuyết trò chơi cho hạ tầng AI dùng chung · Kim Phuc Tran",
+    "Speltheorie voor gedeelde AI-infrastructuur · Kim Phuc Tran"
+  ],
+  "Two interactive experiments on investments in shared AI capabilities, coordination and Nash equilibria.": [
+    "Deux expériences interactives sur l’investissement dans des capacités d’IA partagées, la coordination et les équilibres de Nash.",
+    "Hai thí nghiệm tương tác về đầu tư vào năng lực AI dùng chung, phối hợp và cân bằng Nash.",
+    "Twee interactieve experimenten over investeren in gedeelde AI-capaciteiten, coördinatie en Nash-evenwichten."
+  ],
+  "Research ↗": [
+    "Recherche ↗",
+    "Nghiên cứu ↗",
+    "Onderzoek ↗"
+  ],
+  "Game theory lab / AI sovereignty": [
+    "Théorie des jeux / Souveraineté en IA",
+    "Lý thuyết trò chơi / Chủ quyền AI",
+    "Speltheorie / AI-soevereiniteit"
+  ],
+  "Who pays for shared AI infrastructure?": [
+    "Qui finance l’infrastructure d’IA partagée ?",
+    "Ai chi trả cho hạ tầng AI dùng chung?",
+    "Wie betaalt voor gedeelde AI-infrastructuur?"
+  ],
+  "A group of institutions could share an AI testing facility. Each pays for its own contribution, but everyone can use the results.": [
+    "Plusieurs institutions pourraient partager un centre de test d’IA. Chacune finance sa contribution et toutes bénéficient des résultats.",
+    "Một nhóm tổ chức có thể dùng chung cơ sở kiểm thử AI. Mỗi bên trả cho phần đóng góp của mình và tất cả đều có thể dùng kết quả.",
+    "Instellingen kunnen een AI-testcentrum delen. Elke instelling betaalt de eigen bijdrage en iedereen kan de resultaten gebruiken."
+  ],
+  "Experiment": [
+    "Expérience",
+    "Thí nghiệm",
+    "Experiment"
+  ],
+  "Shared investment": [
+    "Investissement partagé",
+    "Đầu tư chung",
+    "Gezamenlijke investering"
+  ],
+  "Coordination": [
+    "Coordination",
+    "Phối hợp",
+    "Coördinatie"
+  ],
+  "Interactive calculations require JavaScript. The Python program and worked examples are available on GitHub.": [
+    "Les calculs interactifs nécessitent JavaScript. Le programme Python et les exemples résolus sont disponibles sur GitHub.",
+    "Các phép tính tương tác cần JavaScript. Chương trình Python và ví dụ có lời giải có trên GitHub.",
+    "Voor interactieve berekeningen is JavaScript nodig. Het Python-programma en uitgewerkte voorbeelden staan op GitHub."
+  ],
+  "Investment game": [
+    "Jeu d’investissement",
+    "Trò chơi đầu tư",
+    "Investeringsspel"
+  ],
+  "Assumptions": [
+    "Hypothèses",
+    "Giả định",
+    "Aannames"
+  ],
+  "Reset": [
+    "Réinitialiser",
+    "Đặt lại",
+    "Herstellen"
+  ],
+  "Table 13": [
+    "Tableau 13",
+    "Bảng 13",
+    "Tabel 13"
+  ],
+  "Reference ↗": [
+    "Référence ↗",
+    "Tài liệu tham khảo ↗",
+    "Referentie ↗"
+  ],
+  "Choose a row to restore the paper’s inputs.": [
+    "Choisissez une ligne pour reprendre les paramètres de l’article.",
+    "Chọn một hàng để khôi phục tham số trong bài báo.",
+    "Kies een rij om de invoer uit het artikel te herstellen."
+  ],
+  "Total contribution": [
+    "Contribution totale",
+    "Tổng đóng góp",
+    "Totale bijdrage"
+  ],
+  "Nash equilibrium": [
+    "Équilibre de Nash",
+    "Cân bằng Nash",
+    "Nash-evenwicht"
+  ],
+  "Joint optimum": [
+    "Optimum collectif",
+    "Tối ưu chung",
+    "Gezamenlijk optimum"
+  ],
+  "Welfare gain": [
+    "Gain de bien-être",
+    "Phúc lợi tăng thêm",
+    "Welvaartswinst"
+  ],
+  "Model units": [
+    "Unités du modèle",
+    "Đơn vị mô hình",
+    "Modeleenheden"
+  ],
+  "Total contribution against coordination cost": [
+    "Contribution totale selon le coût de coordination",
+    "Tổng đóng góp theo chi phí phối hợp",
+    "Totale bijdrage bij verschillende coördinatiekosten"
+  ],
+  "Coordination cost coefficient δ": [
+    "Coefficient du coût de coordination δ",
+    "Hệ số chi phí phối hợp δ",
+    "Coëfficiënt coördinatiekosten δ"
+  ],
+  "Coordination game": [
+    "Jeu de coordination",
+    "Trò chơi phối hợp",
+    "Coördinatiespel"
+  ],
+  "Incentives": [
+    "Incitations",
+    "Khuyến khích",
+    "Prikkels"
+  ],
+  "Two institutions can coordinate (C) or work independently (F). A sponsor can reward coordination.": [
+    "Deux institutions peuvent se coordonner (C) ou agir séparément (F). Un financeur peut récompenser la coordination.",
+    "Hai tổ chức có thể phối hợp (C) hoặc làm việc độc lập (F). Nhà tài trợ có thể thưởng cho việc phối hợp.",
+    "Twee instellingen kunnen afstemmen (C) of zelfstandig werken (F). Een sponsor kan afstemming belonen."
+  ],
+  "Compare policies": [
+    "Comparer les politiques",
+    "So sánh chính sách",
+    "Beleid vergelijken"
+  ],
+  "Zero incentives restore the original game. The two payment rules are teaching examples.": [
+    "Des incitations nulles rétablissent le jeu initial. Les deux règles de paiement sont des exemples pédagogiques.",
+    "Đặt mức khuyến khích bằng 0 để khôi phục trò chơi gốc. Hai quy tắc chi trả là ví dụ giảng dạy.",
+    "Zonder prikkels keert het oorspronkelijke spel terug. Beide betalingsregels zijn lesvoorbeelden."
+  ],
+  "Who will coordinate?": [
+    "Qui se coordonnera ?",
+    "Ai sẽ phối hợp?",
+    "Wie stemt af?"
+  ],
+  "Each cell shows points for A, then B. Select an outcome to check whether either institution would switch.": [
+    "Chaque case donne les points de A puis de B. Sélectionnez une issue pour voir si une institution changerait de stratégie.",
+    "Mỗi ô ghi điểm của A rồi B. Chọn kết quả để xem có tổ chức nào muốn đổi chiến lược không.",
+    "Elke cel toont de punten van A en daarna B. Kies een uitkomst om te zien of een instelling zou wisselen."
+  ],
+  "Coordinate": [
+    "Se coordonner",
+    "Phối hợp",
+    "Afstemmen"
+  ],
+  "Independent": [
+    "Indépendant",
+    "Độc lập",
+    "Zelfstandig"
+  ],
+  "Numerical results and model assumptions": [
+    "Résultats numériques et hypothèses du modèle",
+    "Kết quả số và giả định mô hình",
+    "Numerieke resultaten en modelaannames"
+  ],
+  "Decision": [
+    "Décision",
+    "Quyết định",
+    "Beslissing"
+  ],
+  "Total X": [
+    "Total X",
+    "Tổng X",
+    "Totaal X"
+  ],
+  "Per actor": [
+    "Par acteur",
+    "Mỗi bên",
+    "Per speler"
+  ],
+  "Ratio R": [
+    "Rapport R",
+    "Tỷ số R",
+    "Verhouding R"
+  ],
+  "Welfare": [
+    "Bien-être",
+    "Phúc lợi",
+    "Welvaart"
+  ],
+  "Each of n identical institutions chooses a nonnegative contribution xᵢ. Let X be the sum. The learning ratio R = AX / (d + δX²) captures gains from investment and losses from coordination complexity. Each participant earns θ ln(1 + R) − c xᵢ² / 2. Welfare is the sum of those payoffs.": [
+    "Chacune des n institutions identiques choisit une contribution xᵢ positive ou nulle, de somme X. Le rapport d’apprentissage R = AX / (d + δX²) reflète les gains d’investissement et les pertes dues à la complexité de coordination. Chacune gagne θ ln(1 + R) − c xᵢ² / 2. Le bien-être est la somme des gains.",
+    "Mỗi tổ chức trong n tổ chức giống nhau chọn mức đóng góp không âm xᵢ. Gọi tổng là X. Tỷ số học hỏi R = AX / (d + δX²) phản ánh lợi ích đầu tư và tổn thất do phối hợp phức tạp. Mỗi bên nhận θ ln(1 + R) − c xᵢ² / 2. Phúc lợi là tổng lợi ích các bên.",
+    "Elk van n identieke instellingen kiest een niet-negatieve bijdrage xᵢ met som X. De leerverhouding R = AX / (d + δX²) weerspiegelt investeringswinst en verlies door complexe coördinatie. Elke deelnemer ontvangt θ ln(1 + R) − c xᵢ² / 2. Welvaart is de som van die opbrengsten."
+  ],
+  "At Nash equilibrium each actor considers its own benefit. The joint optimum accounts for the benefit to all n actors. The chart holds the other inputs fixed as δ varies. The reported gain equals the change in welfare divided by Nash welfare. All units are illustrative.": [
+    "À l’équilibre de Nash, chaque acteur considère son propre bénéfice. L’optimum collectif tient compte des n acteurs. Le graphique fait varier δ à paramètres constants. Le gain est la variation de bien-être divisée par le bien-être de Nash. Les unités sont illustratives.",
+    "Ở cân bằng Nash, mỗi bên xét lợi ích riêng. Tối ưu chung xét lợi ích của cả n bên. Đồ thị thay đổi δ và giữ các đầu vào khác cố định. Mức tăng bằng biến thiên phúc lợi chia cho phúc lợi tại cân bằng Nash. Các đơn vị chỉ để minh họa.",
+    "In het Nash-evenwicht kijkt elke speler naar eigen voordeel. Het gezamenlijke optimum telt de baten van alle n spelers mee. De grafiek varieert δ en houdt de rest vast. De winst is de welvaartsverandering gedeeld door de Nash-welvaart. De eenheden zijn illustratief."
+  ],
+  "Both allocations solve X = K f′(X), where f(X) = ln(1 + R). The Nash coefficient is K = nθ/c and the joint coefficient is K = n²θ/c. The solver uses bisection on the rising part of the curve. The Python version also supports unequal costs and benefits.": [
+    "Les deux solutions vérifient X = K f′(X), où f(X) = ln(1 + R). À Nash, K = nθ/c. À l’optimum collectif, K = n²θ/c. Le calcul utilise la dichotomie sur la partie croissante de la courbe. La version Python accepte aussi des coûts et bénéfices inégaux.",
+    "Cả hai phương án giải X = K f′(X), với f(X) = ln(1 + R). Hệ số Nash là K = nθ/c, hệ số chung là K = n²θ/c. Thuật toán chia đôi trên phần tăng của đường cong. Bản Python cũng hỗ trợ chi phí và lợi ích không đồng đều.",
+    "Beide verdelingen voldoen aan X = K f′(X), met f(X) = ln(1 + R). Voor Nash geldt K = nθ/c en voor het gezamenlijke optimum K = n²θ/c. De berekening gebruikt bisectie op het stijgende deel van de curve. Python ondersteunt ook ongelijke kosten en baten."
+  ],
+  "The original payoffs for CC, CF, FC and FF are (3, 3), (0, 4), (4, 0) and (1, 1). In this lab a contributor earns an extra g. When both coordinate, each also earns m. The gain from choosing C over F is g − 1 + mp if the other party coordinates with probability p.": [
+    "Les gains initiaux pour CC, CF, FC et FF sont (3, 3), (0, 4), (4, 0) et (1, 1). Chaque contributeur gagne g en plus. Si les deux se coordonnent, chacun reçoit aussi m. Choisir C plutôt que F rapporte g − 1 + mp si l’autre se coordonne avec probabilité p.",
+    "Lợi ích ban đầu của CC, CF, FC và FF là (3, 3), (0, 4), (4, 0) và (1, 1). Mỗi bên đóng góp được thêm g. Nếu cả hai phối hợp, mỗi bên còn được m. Chọn C thay cho F đem lại thêm g − 1 + mp nếu bên kia phối hợp với xác suất p.",
+    "De oorspronkelijke opbrengsten voor CC, CF, FC en FF zijn (3, 3), (0, 4), (4, 0) en (1, 1). Elke bijdrager krijgt g extra. Bij wederzijdse afstemming krijgt elk ook m. C kiezen in plaats van F levert g − 1 + mp extra op als de ander met kans p afstemt."
+  ],
+  "A pure Nash equilibrium is an outcome in which neither player can improve by switching alone. When g < 1 < g + m, each player also has an incentive to randomise if the other coordinates with probability (1 − g)/m. Sponsor payments are transfers, so the lab subtracts them from total payoffs when reporting joint value.": [
+    "À un équilibre de Nash pur, aucun joueur ne gagne à changer seul. Quand g < 1 < g + m, chacun peut aussi jouer au hasard si l’autre se coordonne avec probabilité (1 − g)/m. Les paiements du financeur sont des transferts déduits des gains totaux pour calculer la valeur collective.",
+    "Ở cân bằng Nash thuần, không bên nào có lợi khi đơn phương đổi chiến lược. Khi g < 1 < g + m, mỗi bên cũng có động cơ chọn ngẫu nhiên nếu bên kia phối hợp với xác suất (1 − g)/m. Khoản chi của nhà tài trợ là chuyển giao nên được trừ khỏi tổng lợi ích khi tính giá trị chung.",
+    "In een zuiver Nash-evenwicht kan geen speler alleen van keuze veranderen en erop vooruitgaan. Bij g < 1 < g + m kan elke speler ook loten als de ander met kans (1 − g)/m afstemt. Sponsorbetalingen zijn overdrachten en worden voor de gezamenlijke waarde van de totale opbrengst afgetrokken."
+  ],
+  "Kim Phuc Tran · Research and teaching": [
+    "Kim Phuc Tran · Recherche et enseignement",
+    "Kim Phuc Tran · Nghiên cứu và giảng dạy",
+    "Kim Phuc Tran · Onderzoek en onderwijs"
+  ],
+  "Payoff matrix · v2": [
+    "Matrice des gains · v2",
+    "Ma trận lợi ích · v2",
+    "Opbrengstenmatrix · v2"
+  ],
+  "Table 13 · v3": [
+    "Tableau 13 · v3",
+    "Bảng 13 · v3",
+    "Tabel 13 · v3"
+  ],
+  "Institutions": [
+    "Institutions",
+    "Tổ chức",
+    "Instellingen"
+  ],
+  "Coordination cost δ": [
+    "Coût de coordination δ",
+    "Chi phí phối hợp δ",
+    "Coördinatiekosten δ"
+  ],
+  "Benefit weight θ": [
+    "Poids du bénéfice θ",
+    "Trọng số lợi ích θ",
+    "Batengewicht θ"
+  ],
+  "Effort cost c": [
+    "Coût de l’effort c",
+    "Chi phí nỗ lực c",
+    "Inspanningskosten c"
+  ],
+  "Productivity A": [
+    "Productivité A",
+    "Năng suất A",
+    "Productiviteit A"
+  ],
+  "Baseline d": [
+    "Référence d",
+    "Mức cơ sở d",
+    "Basiswaarde d"
+  ],
+  "Credit per contributor g": [
+    "Crédit par contributeur g",
+    "Thưởng mỗi bên đóng góp g",
+    "Krediet per bijdrager g"
+  ],
+  "Bonus for both m": [
+    "Prime aux deux m",
+    "Thưởng cho cả hai m",
+    "Bonus voor beiden m"
+  ],
+  "Original game": [
+    "Jeu initial",
+    "Trò chơi gốc",
+    "Oorspronkelijk spel"
+  ],
+  "Matching bonus": [
+    "Prime de coordination",
+    "Thưởng phối hợp",
+    "Afstemmingsbonus"
+  ],
+  "Credit for each contributor": [
+    "Crédit individuel",
+    "Thưởng từng bên đóng góp",
+    "Krediet per bijdrager"
+  ],
+  "Indifference": [
+    "Indifférence",
+    "Bàng quan",
+    "Onverschilligheid"
+  ],
+  "Both coordinate.": [
+    "Les deux se coordonnent.",
+    "Cả hai phối hợp.",
+    "Beiden stemmen af."
+  ],
+  "Only A coordinates.": [
+    "Seul A se coordonne.",
+    "Chỉ A phối hợp.",
+    "Alleen A stemt af."
+  ],
+  "Only B coordinates.": [
+    "Seul B se coordonne.",
+    "Chỉ B phối hợp.",
+    "Alleen B stemt af."
+  ],
+  "Both work independently.": [
+    "Les deux agissent séparément.",
+    "Cả hai làm việc độc lập.",
+    "Beiden werken zelfstandig."
+  ],
+  "Contribution falls as the cost of coordination grows. The higher curve shows the joint optimum.": [
+    "La contribution baisse lorsque le coût de coordination augmente. La courbe supérieure indique l’optimum collectif.",
+    "Đóng góp giảm khi chi phí phối hợp tăng. Đường trên thể hiện tối ưu chung.",
+    "De bijdrage daalt bij hogere coördinatiekosten. De bovenste curve toont het gezamenlijke optimum."
+  ],
+  "Total contribution at cost {0} is {1} under Nash and {2} at the joint optimum.": [
+    "Au coût {0}, contribution totale de {1} à Nash et de {2} à l’optimum collectif.",
+    "Với chi phí {0}, tổng đóng góp là {1} tại Nash và {2} tại tối ưu chung.",
+    "Bij kosten {0} is de totale bijdrage {1} voor Nash en {2} voor het gezamenlijke optimum."
+  ],
+  "Each institution contributes": [
+    "Chaque institution apporte",
+    "Mỗi tổ chức đóng góp",
+    "Elke instelling draagt zelf"
+  ],
+  "units on its own. A joint plan calls for": [
+    "unités séparément. Un plan collectif prévoit",
+    "đơn vị khi tự quyết định. Kế hoạch chung cần",
+    "eenheden bij. Een gezamenlijk plan vraagt"
+  ],
+  "each, because everyone benefits from the extra work.": [
+    "par institution, car le travail supplémentaire profite à tous.",
+    "đơn vị mỗi bên vì tất cả đều hưởng lợi từ phần việc tăng thêm.",
+    "per instelling, want iedereen profiteert van het extra werk."
+  ],
+  "A {0}. B {1}.": [
+    "A {0}. B {1}.",
+    "A {0}. B {1}.",
+    "A {0}. B {1}."
+  ],
+  "is indifferent": [
+    "est indifférent",
+    "bàng quan",
+    "is onverschillig"
+  ],
+  "gains {0} by switching": [
+    "gagne {0} en changeant",
+    "được thêm {0} khi đổi",
+    "wint {0} door te wisselen"
+  ],
+  "loses {0} by switching": [
+    "perd {0} en changeant",
+    "mất {0} khi đổi",
+    "verliest {0} door te wisselen"
+  ],
+  "Sponsor pays {0} points. Joint value excluding transfers is {1}.": [
+    "Le financeur verse {0} points. Valeur collective hors transferts de {1}.",
+    "Nhà tài trợ trả {0} điểm. Giá trị chung không tính chuyển giao là {1}.",
+    "De sponsor betaalt {0} punten. Gezamenlijke waarde zonder overdrachten is {1}."
+  ],
+  "Pure Nash equilibria": [
+    "Équilibres de Nash purs",
+    "Cân bằng Nash thuần",
+    "Zuivere Nash-evenwichten"
+  ],
+  "{0}. Both players are indifferent. Every pair of probabilities is an equilibrium.": [
+    "{0}. Les deux joueurs sont indifférents. Toute paire de probabilités est un équilibre.",
+    "{0}. Cả hai bên đều bàng quan. Mọi cặp xác suất đều là cân bằng.",
+    "{0}. Beide spelers zijn onverschillig. Elk paar kansen is een evenwicht."
+  ],
+  "{0}. There is also a mixed equilibrium. Each coordinates with probability {1}%.": [
+    "{0}. Il existe aussi un équilibre mixte. Chacun se coordonne avec probabilité {1} %.",
+    "{0}. Còn có cân bằng hỗn hợp. Mỗi bên phối hợp với xác suất {1}%.",
+    "{0}. Er is ook een gemengd evenwicht. Elke speler stemt af met kans {1}%."
+  ],
+  "{0}. One equilibrium has a tie. Neither player has a profitable deviation there.": [
+    "{0}. Un équilibre présente une égalité. Aucun joueur n’y gagne à dévier.",
+    "{0}. Một cân bằng có kết quả hòa. Không bên nào có lợi khi đổi tại đó.",
+    "{0}. Eén evenwicht kent een gelijke stand. Geen speler wint daar door af te wijken."
+  ],
+  "{0}. Each institution prefers to coordinate whatever the other does.": [
+    "{0}. Chacune préfère se coordonner quel que soit le choix de l’autre.",
+    "{0}. Mỗi tổ chức thích phối hợp dù bên kia chọn gì.",
+    "{0}. Elke instelling verkiest afstemming ongeacht de keuze van de ander."
+  ],
+  "{0}. Each prefers independence even though both earn more if they coordinate.": [
+    "{0}. Chacune préfère l’indépendance même si les deux gagneraient davantage en se coordonnant.",
+    "{0}. Mỗi bên thích độc lập dù cả hai được lợi hơn nếu phối hợp.",
+    "{0}. Elk verkiest zelfstandigheid hoewel beiden meer verdienen door af te stemmen."
+  ],
+  "{0} and {1}": [
+    "{0} et {1}",
+    "{0} và {1}",
+    "{0} en {1}"
+  ]
+};
+  const languages = ['en','fr','vi','nl'];
+  const storageKey = 'kpt-lab-language';
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch {}
+  let language = [requested, saved, 'en'].find(key => languages.includes(key));
+  const style = document.createElement('style');
+  style.textContent = `
+  #lab-languages {display:flex;align-items:center;justify-content:flex-end;gap:8px;
+    color:#14354a;background:#edf5f5;padding:6px clamp(12px,4vw,70px);border-bottom:1px solid #d5e6e6;
+    font:600 14px/1.45 system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+  #lab-languages select {box-sizing:border-box;appearance:auto;width:auto;height:auto;min-width:0;
+    max-width:57vw;min-height:34px;font:inherit;color:#12344a;background:white;
+    margin:0;padding:4px 10px;border:1px solid #88abab;border-radius:6px;cursor:pointer}
+  #lab-languages select:focus-visible {outline:3px solid #008579;outline-offset:1px}
+  html:where(:not(:lang(en))) :is(h1,h2,h3,p,label,button,summary,th,td,a,span) {overflow-wrap:anywhere}
+  html:where(:not(:lang(en))) select {max-width:100%}
+  `;
+  document.head.append(style);
+  const bar = document.createElement('div');
+  bar.id = 'lab-languages';
+  bar.innerHTML = '<label for="lab-lang"></label><select id="lab-lang"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="nl" value="nl">Nederlands</option></select>';
+  const picker = bar.lastElementChild;
+  document.body.prepend(bar);
+
+  // Numbered slots hold changing measurements and nested labels in live output.
+  const patterns = Object.keys(entries).filter(k=>k.includes('{0}')).map(k=>{
+    const re = k.split(/\{\d+\}/).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.+?)');
+    return [new RegExp('^'+re+'$'), entries[k]];
+  });
+  function translate(s) {
+    if (language === 'en' || !/[a-zA-Z]/.test(s)) return s;
+    const i = languages.indexOf(language)-1;
+    if (Object.hasOwn(entries,s)) return entries[s][i];
+    for (const [pattern, values] of patterns) {
+      const match = pattern.exec(s);
+      if (match) return values[i].replace(/\{(\d+)\}/g, (_,n)=>translate(match[1+Number(n)]));
+    }
+    return s;
+  }
+  const sources = new WeakMap();
+  function update(node,attr) {
+    const value = attr ? node.getAttribute(attr) : node.data;
+    if (!value || !/[a-zA-Z]/.test(value)) return;
+    if (!sources.has(node)) sources.set(node,{});
+    const memory = sources.get(node);
+    const original = memory[attr]?.last === value ? memory[attr].source : value;
+    const s = original.trim().replace(/\s+/g,' ');
+    const t = translate(s);
+    const last = t===s ? original : original.replace(/\S[\s\S]*\S|\S/,()=>t);
+    memory[attr] = {last,source:original};
+    if (value !== last) {
+      if (attr) node.setAttribute(attr,last);
+      else {
+        const owner = node.parentElement;
+        if (owner?.tagName==='OPTION' && !owner.hasAttribute('value')) owner.value=owner.value;
+        node.data=last;
+      }
+    }
+  }
+  const attrs = ['title','alt','placeholder','aria-label','aria-valuetext','content'];
+  function localize(node) {
+    if (node===bar || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE)$/.test(node.tagName)) return;
+    if (node.nodeType===3) update(node,'');
+    if (node.nodeType!==1) return;
+    for (const attr of attrs) if (node.hasAttribute(attr)) update(node,attr);
+    for (const child of node.childNodes) localize(child);
+  }
+  const observer = new MutationObserver(records=>{
+    observer.disconnect();
+    for (const change of records) {
+      if (change.type==='childList') for (const child of change.addedNodes) localize(child);
+      else localize(change.target);
+    }
+    observe();
+  });
+  function observe() {
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
+  }
+  function apply() {
+    observer.disconnect();
+    document.documentElement.lang = picker.value = language;
+    bar.firstChild.textContent = ['Language','Langue','Ngôn ngữ','Taal'][languages.indexOf(language)];
+    localize(document.documentElement);
+    observe();
+    window.dispatchEvent(new Event('resize'));
+  }
+  picker.addEventListener('change',()=>{
+    language = picker.value;
+    try { localStorage.setItem(storageKey,language); } catch {}
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',language);
+      history.replaceState(history.state,'',url);
+    } catch {}
+    apply();
+  });
+  apply();
+})();
+</script>
+</body></html>
