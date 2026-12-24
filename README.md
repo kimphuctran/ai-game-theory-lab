@@ -1,5 +1,7 @@
 # Game theory for shared AI infrastructure
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · ENSAIT, Université de Lille · GEMTEX
 
 Two organisations could share an AI evaluation facility. Both would benefit from a better benchmark, but each pays for its own staff time. **How much will each contribute?** A second experiment asks when a reward for joint work can sustain cooperation.
